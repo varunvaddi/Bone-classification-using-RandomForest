@@ -1,2 +1,21 @@
-# Classification-of-Fractured-Bone-using-Machine-Learning
-The Random Forest Algorithm uses the predictions received from the decision trees and the calculated scores of the images in the dataset to classify the given image and uses python libraries for picturizing it as the desired output, the accuracy is very high using this technique and the exposed output can be stored in database for future reference.
+# Body part classification with Random Forest
+
+Undergraduate project: a random forest that identifies which body part a medical image shows (chest, elbow, finger, hand, head, shoulder or wrist). It does not detect fractures and is not for medical use.
+
+## Run the app
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## How it works
+Each image is resized to 32×32 and its pixel values are fed to a 200-tree random forest. The app trains at startup from the saved features (`X.txt.npy`, `Y.txt.npy`), which takes a few seconds.
+
+## Results
+| Evaluation on 216 images | Accuracy |
+|---|---|
+| 80/20 split (44 test images) | 84% |
+| 5-fold cross-validation | 87% |
+| 5-fold, near-copies kept in the same fold | 80–84% |
+
+`BoneClassification.py` is the original desktop (Tkinter) version.

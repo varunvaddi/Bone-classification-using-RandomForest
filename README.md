@@ -2,6 +2,10 @@
 
 Undergraduate project: a random forest that identifies which body part a medical image shows (chest, elbow, finger, hand, head, shoulder or wrist). It does not detect fractures and is not for medical use.
 
+**[Try the live app](https://bone-classification-rf.streamlit.app/)** (the first load can take a few minutes)
+
+[![Screenshot of the body part classifier app](docs/app.png)](https://bone-classification-rf.streamlit.app/)
+
 ## Run the app
 ```bash
 pip install -r requirements.txt
